@@ -2,10 +2,9 @@ These are not implemented yet! Yet.
 
 I should probably bake this into `sweatshop --help`. Commander does that for a reason.
 
-`sweatshop config [--edit] [--reset]`
+`sweatshop config ???`
 - Create a configuration file for sweatshop
-- `edit` will additionally open the file in your system editor
-- `reset` will replace the file with the default file
+- in local/home/system? interactive defaults? noninteractive version?
 
 `sweatshop directory`
 - DEPRECATE
