@@ -10,10 +10,12 @@ I should probably bake this into `sweatshop --help`. Commander does that for a r
 `sweatshop directory`
 - DEPRECATE
 
-`sweatshop job [--edit] [--reset] <name>`
+`sweatshop job [--edit] [--reset] [--check] [--list] <name>`
 - Create a job file for sweatshop with the given name
 - `edit` will additionally open the file in your system editor
 - `reset` will replace the file with the default file
+- `check` will do some light validation to make sure your syntax is valid
+- `list` will list all the currently available jobs
 
 `sweatshop setup`
 - Create the appropriate config directories owned by the appropriate user and group
