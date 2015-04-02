@@ -17,6 +17,10 @@ I should probably bake this into `sweatshop --help`. Commander does that for a r
 - `check` will do some light validation to make sure your syntax is valid
 - `list` will list all the currently available jobs
 
+`sweatshop audit [job-name]`
+- Lists all available jobs
+- Validates the syntax of a job file
+
 `sweatshop setup`
 - Create the appropriate config directories owned by the appropriate user and group
 
