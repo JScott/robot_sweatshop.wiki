@@ -1,0 +1,22 @@
+These are not implemented yet! Yet.
+
+I should probably bake this into `sweatshop --help`. Commander does that for a reason.
+
+`sweatshop config [--edit] [--reset]`
+- Create a configuration file for sweatshop
+- `edit` will additionally open the file in your system editor
+- `reset` will replace the file with the default file
+
+`sweatshop directory`
+- DEPRECATE
+
+`sweatshop job [--edit] [--reset] <name>`
+- Create a job file for sweatshop with the given name
+- `edit` will additionally open the file in your system editor
+- `reset` will replace the file with the default file
+
+`sweatshop setup`
+- Create the appropriate config directories owned by the appropriate user and group
+
+`sweatshop <start|stop>`
+- Start the eye configuration
