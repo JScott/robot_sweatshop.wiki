@@ -14,8 +14,6 @@ I should probably bake this into `sweatshop --help`. Commander does that for a r
 - Create a job file for sweatshop with the given name
 - `edit` will additionally open the file in your system editor
 - `reset` will replace the file with the default file
-- `check` will do some light validation to make sure your syntax is valid
-- `list` will list all the currently available jobs
 
 `sweatshop audit [job-name]`
 - Lists all available jobs
