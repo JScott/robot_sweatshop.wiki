@@ -10,7 +10,7 @@ I should probably bake this into `sweatshop --help`. Commander does that for a r
 `sweatshop directory`
 - DEPRECATE
 
-`sweatshop job [--edit] [--reset] [--check] [--list] <name>`
+`sweatshop job [--edit] [--reset] <name>`
 - Create a job file for sweatshop with the given name
 - `edit` will additionally open the file in your system editor
 - `reset` will replace the file with the default file
