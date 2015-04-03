@@ -2,7 +2,7 @@ These are not implemented yet! Yet.
 
 I should probably bake this into `sweatshop --help`. Commander does that for a reason.
 
-`sweatshop config ???`
+`sweatshop config [--edit] [--reset] ????`
 - Create a configuration file for sweatshop
 - in local/home/system? interactive defaults? noninteractive version?
 
