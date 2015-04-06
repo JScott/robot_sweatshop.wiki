@@ -2,6 +2,8 @@ These are not implemented yet! Yet.
 
 I should probably bake this into `sweatshop --help`. Commander does that for a reason.
 
+Interactive mode by default? I can create YAML files for you and that's likely what you want.
+
 `sweatshop config [--edit] [--reset] ????`
 - Create a configuration file for sweatshop
 - in local/home/system? interactive defaults? noninteractive version?
