@@ -1,4 +1,5 @@
 [Command Line API](commandline-api)
+[Config best practices](config-best-practices)
 
 ### /tmp/.robot_sweatshop-eye-config.yaml
 
