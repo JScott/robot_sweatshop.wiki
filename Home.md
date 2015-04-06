@@ -12,8 +12,10 @@ To work around it, use sudo. Security won't be compromised if you specify a user
 
 ### Configuration directories
 
-Robot Sweatshop looks for configuration files, in order of least to most priority:
-- The gem folder for defaults
+Robot Sweatshop looks for configuration files in this order of least to most priority:
+- The gem directory for defaults
 - `/etc/robot_sweatshop`
 - `~/.robot_sweatshop`
-- './robot_sweatshop`
+- `./robot_sweatshop`
+
+It's up to you to set the appropriate permissions for these directories.
