@@ -9,3 +9,11 @@ When starting without sudo on OSX, the Eye server doesn't get created and will h
 I've noticed problems on OSX when Eye gets loaded without sudo. You might see this, for example, if you run `eye load robot_sweatshop.production.eye -f`. I'm not sure what's causing it yet but I think it's the root of the issue as it works fine on Linux.
 
 To work around it, use sudo. Security won't be compromised if you specify a user and group in your config.
+
+### Configuration directories
+
+Robot Sweatshop looks for configuration files, in order of least to most priority:
+- The gem folder for defaults
+- `/etc/robot_sweatshop`
+- `~/.robot_sweatshop`
+- './robot_sweatshop`
