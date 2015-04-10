@@ -10,4 +10,4 @@ Robot Sweatshop exposes some variables in the environment when it parses a Git p
 
 So if you were to `echo $branch`, you would get print the branch of the commit that triggered the job.
 
-I've found that hash makes a good unique job ID.
+I've found that hash helps to make a good job ID for logging.
