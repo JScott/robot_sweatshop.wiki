@@ -2,6 +2,8 @@
 
 [Command line API](Commandline-API)
 
+[Git payload variables](Git-payload-variables)
+
 # Best Practices
 
 [config.yaml](Best-Practices#configyaml)
