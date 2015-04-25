@@ -4,6 +4,6 @@
 
 # Best Practices
 
-[Async jobs](async)
+[config.yaml](Best-Practices#configyaml)
 
-[config.yaml](config)
+[Async jobs](Best-Practices#async)
