@@ -2,6 +2,8 @@
 
 [Command line API](Commandline-API)
 
+[Job configuration](Job-configuration)
+
 [Git payload variables](Git-payload-variables)
 
 # Best Practices
