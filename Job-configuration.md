@@ -1,5 +1,5 @@
-If you don't provide a `branch_whitelist` value, there will be no verification of what branch was pushed. If a whitelist is provided then it will check the context for the `branch` variable. This is set when parsing a payload from a Git hook but may be overridden by the environment variables provided so be careful.
+If you don't provide a `branch_whitelist` value, there will be no verification of what branch was pushed. If a whitelist is provided then it will check the payload for the `branch` variable.
 
-If you don't have a list of commands then...
+If you don't have a list of commands then the job won't run. There's no point to a job without some commands to run.
 
-If you don't have a list of environment variables then...
+If you don't have a list of environment variables then nothing beyond the payload data gets added to the environment.
