@@ -1,4 +1,4 @@
-Robot Sweatshop exposes some variables in the environment when it parses a Git payload. They are:
+Robot Sweatshop exposes some variables in the environment when it parses a GitHub or Bitbucket payload. They are:
 
 - author
 - hash
