@@ -9,7 +9,7 @@ logfile_path: /var/log/robot_sweatshop
 job_path: /etc/robot_sweatshop/jobs
 workspace_path: /etc/robot_sweatshop/workspaces
 database_path: /var/db/robot_sweatshop
-scripts_path: /opt/scripts
+scripts_path: /etc/robot_sweatshop/scripts
 ```
 
 # Async
