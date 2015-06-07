@@ -1,16 +1,15 @@
 # config.yaml
 
+These custom overrides are good for a dedicated Continuous Integration server:
+
 ```
 ---
-pidfile_directory: /var/run/robot_sweatshop
-logfile_directory: /var/log/robot_sweatshop
-job_directory: /etc/robot_sweatshop/jobs
-workspace_directory: /etc/robot_sweatshop/workspaces
-moneta_directory: /var/db/robot_sweatshop
-user: ci-bot
-group: nogroup
-http_port: 8080
-http_bind: 0.0.0.0
+pidfile_path: /var/run/robot_sweatshop
+logfile_path: /var/log/robot_sweatshop
+job_path: /etc/robot_sweatshop/jobs
+workspace_path: /etc/robot_sweatshop/workspaces
+database_path: /var/db/robot_sweatshop
+scripts_path: /opt/scripts
 ```
 
 # Async
