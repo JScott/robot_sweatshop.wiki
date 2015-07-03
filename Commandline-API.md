@@ -11,3 +11,6 @@ I should probably bake this into `sweatshop --help`. Commander does that for a r
 
 `sweatshop <start|stop>`
 - Start the eye configuration
+
+`sweatshop gears ...`
+- Syntactic sugar for using [`sweatshop-gears`](https://github.com/JScott/sweatshop-gears-cli)
