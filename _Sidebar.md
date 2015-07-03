@@ -4,6 +4,8 @@
 
 [Job configuration](Job-configuration)
 
+[Jobs from a repo](Implicit-jobs)
+
 [Git payload variables](Git-payload-variables)
 
 # Best Practices
