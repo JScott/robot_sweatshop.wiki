@@ -1,11 +1,11 @@
 I should probably bake this into `sweatshop --help`. Commander does that for a reason.
 
-`sweatshop config [--auto] [local|user]`
+`sweatshop config [--auto] [--user]`
 - Creates and edits a configuration file for sweatshop
-- Defaults to creating it in your local directory
 - `auto` will create the file without any prompts
+- `user` will create the file at the user level instead of in the local path
 
-`sweatshop job [--auto] <name>`
+`sweatshop plan [--auto] <name>`
 - Creates and edits a job file for sweatshop with the given name
 - `auto` will create the file without any prompts
 
