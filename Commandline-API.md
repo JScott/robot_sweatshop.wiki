@@ -1,6 +1,6 @@
 I should probably bake this into `sweatshop --help`. Commander does that for a reason.
 
-`sweatshop config [--auto] [--user]`
+`sweatshop configure [--auto] [--user]`
 - Creates and edits a configuration file for sweatshop
 - `auto` will create the file without any prompts
 - `user` will create the file at the user level instead of in the local path
