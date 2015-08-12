@@ -13,5 +13,5 @@ I should probably bake this into `sweatshop --help`. Commander does that for a r
 - Start the eye configuration
 
 `sweatshop-gears install [--path] <package-name>`
-- See [Sweatshop Gears](https://github.com/JScott/sweatshop-gears-cli) for more information on installing helper scripts and processes
+- See [Sweatshop Gears](https://github.com/JScott/sweatshop-gears-cli) for information on installing helper scripts and processes
 - `path` will set the working path for downloading package metadata
